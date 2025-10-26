@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virrak'a Ozel Super MACERA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-container" class="terminal-container">
+        <h1 class="command-text glow-red">GIRIS KONTROLU</h1>
+        <p class="command-text">Yalnizca ozel erisim kodlariyla girilebilir.</p>
+        <div class="login-input-group">
+            <label for="username" class="command-text">Kullanici Adi:</label>
+            <input type="text" id="username" class="command-input">
+        </div>
+        <div class="login-input-group">
+            <label for="password" class="command-text">Sifre:</label>
+            <input type="password" id="password" class="command-input">
+        </div>
+        <button id="login-button" class="command-button action-red">GIRIS YAP</button>
+        <p id="login-message" class="command-text error-text"></p>
+    </div>
+
+    <div id="content-container" class="hidden">
+        <div class="terminal">
+            <header class="terminal-header">
+                <span class="terminal-prompt">USER@ALOS-WORLD:~$</span>
+                <span class="command-text">super_virrak_run.exe</span>
+            </header>
+            
+            <div class="terminal-body">
+                <p class="command-text message-text">Merhaba Sevgilim! Sana kucuk bir macera hazirladim. Kontrolleri kullanarak (A, D ile saga sola, SPACE ile zipla) 5 yildizi topla ve gizli mesaji bul!</p>
+                <p id="game-info" class="command-text game-status-text">OYUN BASLATILIYOR...</p>
+                
+                <div id="game-area" class="sky-background">
+                    
+                    <div id="player" class="player">
+                        <div class="head"></div>
+                        <div class="body"></div>
+                    </div>
+                    
+                    <div id="star" class="star">⭐</div>
+
+                    <div id="portal" class="portal hidden"></div>
+                </div>
+            </div>
+            
+            <footer class="terminal-footer">
+                <span class="terminal-prompt">ALOS@VIRRAK-LOVE:~$</span>
+                <span class="command-text">gule gule</span>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
